@@ -12,18 +12,21 @@ export const Hero = () => {
           I'm a full-stack developer with 6 months experience in ReactJS and
           Spring boot. Reach out if you'd like to learn more!  
         </p>
-        <a href="#contact" className={styles.contactBtn}>
-          Contact Me
+        <a href="https://drive.google.com/file/d/1XsVSIIdiQ00pxcVkFymy44tsH5t_qIFq/view?usp=drivesdk"
+         target="_blank"
+          rel="noopener noreferrer"
+        className={styles.contactBtn}>
+          Download CV
         </a>
-        {/* Resume Button */}
-        <a
+        
+        {/* <a
           href="https://drive.google.com/file/d/1XsVSIIdiQ00pxcVkFymy44tsH5t_qIFq/view?usp=drivesdk"
           target="_blank"
           rel="noopener noreferrer"
           className={styles.resumeBtn}
         >
           Download CV
-        </a>
+        </a> */}
       </div>
       <img
         src={getImageUrl("hero/sssksk.png")}
