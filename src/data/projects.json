@@ -1,0 +1,26 @@
+[
+  {
+    "title": "CRM Customer Relationship Management",
+    "imageSrc": "projects/cr.png",
+"description": " i)  Developed CRM using Java, Spring Boot, Spring Data JPA , JDBC, MYSQL for backend; HTML5, CSS, Bootstrap, for frontend.... ii) Created dynamic web experiences with seamless interactivity and user-friendly validation for login, Admin, Add-Employee, Employee-list, Product Add-Product, Product-list, About us, Contact us, etc..",
+    "skills": ["React", "Spring boot", "MySQL"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/Sharik123278/CRM-Customar-Relationship-Management.git"
+  },
+  {
+    "title": " Shopping E-commerce Web Application",
+    "imageSrc": "projects/ecom.png",
+"description": "i) Developed E-commerce using React.js, TailwindCSS, javascript, HTML5, CSS, Bootstrap for frontend ii) Created web page user-friendly validation for home, top Rated, kids-wear, Men-wears, Electronic, Trending - Products, About us, Contact us, etc..",
+    "skills": ["React.js", "Tailwind css", "Javascript", "HTML", "CSS"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/Sharik123278/Ecommerce.git"
+  },
+  {
+    "title": "Admin Dashboard Stock Analysis",
+    "imageSrc": "projects/desh.png",
+"description": " i) Developed Admin Deshboard Stock Analysis using React.js, HTML5, CSS, Bootstrap, for frontend. ii) Created web page user-friendly validation for Store,- Dashboard, Product, Categories, Customer,Setting etc ",
+    "skills": ["React", "HTML5", "CSS", "Bootstrap"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/Sharik123278/Admin-Deshboard-Stock-Analysis...git"
+  }
+]

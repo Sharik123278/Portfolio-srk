@@ -1,0 +1,30 @@
+[
+  {
+    "role": "Software Engineer",
+    "organisation": "Smart Programming",
+    "startDate": "Sept, 2024",
+    "endDate": "Dec, 2024",
+    "experiences": ["Worked on Spring boot, React.js", "Create the Customer Realation Management System"],
+    "imageSrc": "history/smatp.png"
+  },
+  {
+    "role": "Frontend Developer Intern",
+    "organisation": "Yuva Intern",
+    "startDate": "July, 2025",
+    "endDate": "Sept, 2025",
+    "experiences": ["Worked on React.js", "Designed the Shpping E-commerce Web Application"],
+    "imageSrc": "history/yuvai.png"
+  },
+  {
+    "role": "Backend Developer Intern",
+    "organisation": "Yuva Intern",
+    "startDate": "July, 2025",
+    "endDate": "Sept, 2025",
+    "experiences": [
+      "Worked on Spring boot",
+      "Designed the RestFul Web Services etc.",
+      "Created the Database Schema"
+    ],
+    "imageSrc": "history/yuvai.png"
+  }
+]
